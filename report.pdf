@@ -1,0 +1,30 @@
+ 1. Objective
+
+Recognize handwritten digits using CNN.
+
+2. Dataset
+
+MNIST dataset
+
+60,000 training images
+10,000 testing images
+3. Model
+
+CNN Architecture:
+
+Conv2D
+MaxPooling
+Conv2D
+MaxPooling
+Flatten
+Dense
+Dense
+4. Accuracy
+Test Accuracy: 98%+
+5. Sample Predictions
+
+Add screenshots.
+
+6. Conclusion
+
+The CNN model successfully classified handwritten digits with high accuracy.
